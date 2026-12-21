@@ -31,8 +31,15 @@ Active Members
 Alumni
 {: .intro}
 
+{% assign alumni = site.members | where: "group", "alumni" %}
+{% assign years = alumni | map: "year" | uniq | sort | reverse %}
 
-{% include list.html data="members" component="portrait" filter="group == 'alumni'" %}
+{% for year in years %}
+### Class of {{year}}
+
+{% capture yearfilter %}group == 'alumni' and year == {{year}}{% endcapture %}
+{% include list.html data="members" component="portrait" filter=yearfilter %}
+{% endfor %}
 
 {% include section.html %}
 
