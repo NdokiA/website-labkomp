@@ -1,7 +1,7 @@
 ---
 name: Achmad Nabawi Dewa Wardhana
 image: images/team/iwak.png
-role: undergraduate
+role: undergrad
 group: active
 year: 2027
 affiliation: Universitas Indonesia

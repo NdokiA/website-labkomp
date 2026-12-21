@@ -1,7 +1,7 @@
 ---
 name: Tiara Nafiza Romdloni
 image: images/team/yahro.png
-role: undergraduate
+role: undergrad
 group: active
 year: 2027
 affiliation: Universitas Indonesia
