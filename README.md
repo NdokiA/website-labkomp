@@ -5,6 +5,6 @@
 
   # NdokiA's Website
 
-  Visit **[ndokia.github.io/website-labkomp](https://ndokia.github.io/website-labkomp)** 🚀
+  Visit **[complabmme.id](http://complabmme.id)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
