@@ -1,1 +1,77 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://complabmme.id/feed.xml" rel="self" type="application/atom+xml" /><link href="http://complabmme.id/" rel="alternate" type="text/html" /><updated>2026-12-21T04:12:11+00:00</updated><id>http://complabmme.id/feed.xml</id><title type="html">NdokiA</title><subtitle>An engaging 1-3 sentence description of your lab.</subtitle><entry><title type="html">Example post 3</title><link href="http://complabmme.id/2023/02/23/example-post-3.html" rel="alternate" type="text/html" title="Example post 3" /><published>2023-02-23T00:00:00+00:00</published><updated>2026-12-18T21:41:11+00:00</updated><id>http://complabmme.id/2023/02/23/example-post-3</id><content type="html" xml:base="http://complabmme.id/2023/02/23/example-post-3.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>john-doe</name></author><category term="biology," /><category term="medicine" /><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="http://complabmme.id/images/photo.jpg" /><media:content medium="image" url="http://complabmme.id/images/photo.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Example post 2</title><link href="http://complabmme.id/2021/09/30/example-post-2.html" rel="alternate" type="text/html" title="Example post 2" /><published>2021-09-30T00:00:00+00:00</published><updated>2026-12-18T21:41:11+00:00</updated><id>http://complabmme.id/2021/09/30/example-post-2</id><content type="html" xml:base="http://complabmme.id/2021/09/30/example-post-2.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>jane-smith</name></author><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary></entry><entry><title type="html">Example post 1</title><link href="http://complabmme.id/2019/01/07/example-post-1.html" rel="alternate" type="text/html" title="Example post 1" /><published>2019-01-07T00:00:00+00:00</published><updated>2026-12-18T21:41:11+00:00</updated><id>http://complabmme.id/2019/01/07/example-post-1</id><content type="html" xml:base="http://complabmme.id/2019/01/07/example-post-1.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>sarah-johnson</name></author><category term="biology" /><category term="medicine" /><category term="big data" /><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary></entry></feed>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://complabmme.id/feed.xml" rel="self" type="application/atom+xml" /><link href="http://complabmme.id/" rel="alternate" type="text/html" /><updated>2026-12-21T05:04:34+00:00</updated><id>http://complabmme.id/feed.xml</id><title type="html">Laboratorium Komputasi Material</title><subtitle>An engaging 1-3 sentence description of your lab.</subtitle><entry><title type="html">Warm Greetings from Daegu: Visiting the Simulation and Machine Learning for Soft Matter Lab at DGIST</title><link href="http://complabmme.id/2026/12/01/visit-dgist.html" rel="alternate" type="text/html" title="Warm Greetings from Daegu: Visiting the Simulation and Machine Learning for Soft Matter Lab at DGIST" /><published>2026-12-01T00:00:00+00:00</published><updated>2026-12-21T05:03:34+00:00</updated><id>http://complabmme.id/2026/12/01/visit-dgist</id><content type="html" xml:base="http://complabmme.id/2026/12/01/visit-dgist.html"><![CDATA[<p>Designing a better material often means looking at it on more than one scale. Our lab works mostly at the atomic level, using first-principles calculations and machine learning interatomic potentials. The Simulation and Machine Learning for Soft Matter Lab (SM2L), led by Prof. Su-Mi Hur at the Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea, works on the scales above it. The lab is known for coarse-grained and mesoscale simulation of polymers, field-theoretic methods for self-assembly, directed self-assembly for next-generation lithography, and machine learning for polymer design.</p>
+
+<p>Bringing these two worlds together was the aim of this visit. Our groups already share a track record: Prof. Hur co-authored our study on machine-learning-assisted tensile strength prediction of titanium alloys (IEEE Access, 2024). Building on that, our lab member Agrin Febrian Pradana joined SM2L as a visiting researcher from late November to December 2026, to exchange methods and deepen the collaboration between Universitas Indonesia and DGIST.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="With Prof. Su-Mi Hur and the members of SM2L at DGIST, Daegu.">
+    <img src="/images/blog/agrin-korea.jpeg" style="
+        width: 80%;
+        max-height: unset;
+      " alt="With Prof. Su-Mi Hur and the members of SM2L at DGIST, Daegu." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      With Prof. Su-Mi Hur and the members of SM2L at DGIST, Daegu.
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="a-two-way-exchange">A Two-Way Exchange</h2>
+
+<p>The visit was designed to go both ways. Agrin brought our lab’s atomistic toolkit, including density functional theory and machine learning interatomic potentials, applied to ion-doped hydroxyapatite coatings on titanium implants. In return, he learned SM2L’s approach to coarse-grained and mesoscale modeling and its machine learning workflows for materials design. The common ground between the two labs is machine learning for materials, and the goal is a multiscale picture of how the coating and the implant surface interact, from single atoms up to the mesoscale.</p>
+
+<h2 id="presenting-our-work">Presenting Our Work</h2>
+
+<p>During the visit, Agrin presented our ongoing dissertation research to the lab:</p>
+
+<ul>
+  <li><strong>Multiscale Design of Mg/Zn-Doped Hydroxyapatite Coating on Titanium</strong>
+Agrin Febrian Pradana</li>
+</ul>
+
+<p>The talk covered the full workflow, from machine learning screening that identified magnesium and zinc as the dopants with the strongest effect on hydroxyapatite crystallinity, through first-principles calculations of the doped structures, to the next step: machine learning interatomic potentials for large-scale simulation of the coating–titanium interface.</p>
+
+<h2 id="more-than-research">More Than Research</h2>
+
+<p>A month in Daegu was not only about science. Lab lunches, long discussions and Agrin’s first snowfall in Korea turned the visit into a warm memory. We are deeply grateful to Prof. Su-Mi Hur and every member of SM2L for their hospitality, their guidance and the friendship they offered our colleague. 정말 감사합니다!</p>
+
+<h2 id="looking-ahead">Looking Ahead</h2>
+
+<p>This visit is a step toward a lasting partnership between the Computational Materials Laboratory at Universitas Indonesia and SM2L at DGIST. We look forward to combining our atomistic methods with SM2L’s mesoscale expertise, and to more exchanges between our students in the years to come.</p>]]></content><author><name>andiko-krisdiawan</name></author><category term="research" /><category term="international" /><summary type="html"><![CDATA[Designing a better material often means looking at it on more than one scale. Our lab works mostly at the atomic level, using first-principles calculations and machine learning interatomic potentials. The Simulation and Machine Learning for Soft Matter Lab (SM2L), led by Prof. Su-Mi Hur at the Daegu Gyeongbuk Institute of Science and Technology (DGIST), Korea, works on the scales above it. The lab is known for coarse-grained and mesoscale simulation of polymers, field-theoretic methods for self-assembly, directed self-assembly for next-generation lithography, and machine learning for polymer design.]]></summary></entry><entry><title type="html">To The Future of Machine Learning Interatomic Potentials: CECAM-TW’s MLIP Workshop</title><link href="http://complabmme.id/2026/10/02/cecam-taiwan.html" rel="alternate" type="text/html" title="To The Future of Machine Learning Interatomic Potentials: CECAM-TW’s MLIP Workshop" /><published>2026-10-02T00:00:00+00:00</published><updated>2026-12-21T05:03:34+00:00</updated><id>http://complabmme.id/2026/10/02/cecam-taiwan</id><content type="html" xml:base="http://complabmme.id/2026/10/02/cecam-taiwan.html"><![CDATA[<p>Machine learning interatomic potentials (MLIPs) are changing how we simulate materials. First-principles methods such as density functional theory (DFT) are accurate, but they can only handle a few hundred atoms over very short timescales. Classical force fields reach much larger systems, but they often break down in complex chemical environments. MLIPs bridge the two: they learn the energy landscape of atoms from DFT data, then run simulations at near-quantum accuracy for a fraction of the cost.</p>
+
+<p>As MLIPs move from method development into real applications, the people who build these models and the people who use them need a place to meet. That was the goal of <em>Machine Learning Interatomic Potentials: Bridging Model Development and Interdisciplinary Applications</em>, a CECAM flagship workshop organized by CECAM-TW in Taiwan. With machine learning reshaping how materials are explored and optimized, the Computational Materials Laboratory sent a delegation to deepen our understanding of the field and bring this knowledge home to Universitas Indonesia, to help advance in-silico materials research in Indonesia.</p>
+
+<figure class="figure">
+  <a class="figure-image" aria-label="Participants at CECAM-TW, Academia Sinica, Taipei.">
+    <img src="/images/blog/mlip-taiwan.jpeg" style="
+        width: 60%;
+        max-height: unset;
+      " alt="Participants at CECAM-TW, Academia Sinica, Taipei." loading="lazy" onerror="this.src = '/images/fallback.svg'; this.onerror = null;" />
+  </a>
+  
+    <figcaption class="figure-caption">
+      Participants at CECAM-TW, Academia Sinica, Taipei.
+
+    </figcaption>
+  
+</figure>
+
+<h2 id="four-days-at-academia-sinica">Four Days at Academia Sinica</h2>
+
+<p>The workshop ran for four days at Academia Sinica, from 30 September to 3 October 2026. Researchers from around the world presented both how they train and develop MLIPs and how they apply them to specific problems. Many of the speakers have built tools we use in our own work: Olexandr Isayev presented AIMNet2 for general-purpose molecular modeling, Seungwu Han spoke on universal MLIPs and agentic programs, and Gábor Csányi, one of the minds behind MACE, presented his work on first-principles force fields. Talks by Pavlo O. Dral, Michele Ceriotti, Nong Artrith and many others showed where the field is heading, from pushing the limits of unconstrained models to using machine learning to speed up materials discovery.</p>
+
+<h2 id="presenting-our-work">Presenting Our Work</h2>
+
+<p>We also presented two posters on our ongoing research, which combines generative AI, predictive models, MLIPs and first-principles calculations:</p>
+
+<ul>
+  <li><strong>ML-Guided Multi-Scale Screening of Ion-Doped Hydroxyapatite for Titanium Implant Coatings: From Classical Regression to DFT-Based Candidate Prioritization toward Machine-Learning Interatomic Potentials</strong>
+Agrin Febrian Pradana, Jaka Fajar Fatriansyah, Donanta Dhaneswara</li>
+  <li><strong>Evaluating Generative AI for Efficient Perovskite Discovery through Chemical Diversity and Structural Validity</strong>
+Andiko Putra Pratama Krisdiawan, Jaka Fajar Fatriansyah</li>
+</ul>
+
+<h2 id="what-we-brought-home">What We Brought Home</h2>
+
+<p>We came back with a clearer picture of where MLIP research is going and how we can contribute to it, along with new colleagues and friends from around the world. We look forward to putting these ideas into practice in our lab and to the collaborations that grow from the connections we made in Taipei.</p>]]></content><author><name>andiko-krisdiawan</name></author><category term="workshop" /><category term="international" /><category term="mlip" /><summary type="html"><![CDATA[Machine learning interatomic potentials (MLIPs) are changing how we simulate materials. First-principles methods such as density functional theory (DFT) are accurate, but they can only handle a few hundred atoms over very short timescales. Classical force fields reach much larger systems, but they often break down in complex chemical environments. MLIPs bridge the two: they learn the energy landscape of atoms from DFT data, then run simulations at near-quantum accuracy for a fraction of the cost.]]></summary></entry><entry><title type="html">A Milestone for Journal of Materials Exploration and Findings: Now SINTA 2 Accredited</title><link href="http://complabmme.id/2026/07/29/jmef-sinta2.html" rel="alternate" type="text/html" title="A Milestone for Journal of Materials Exploration and Findings: Now SINTA 2 Accredited" /><published>2026-07-29T00:00:00+00:00</published><updated>2026-12-21T05:03:34+00:00</updated><id>http://complabmme.id/2026/07/29/jmef-sinta2</id><content type="html" xml:base="http://complabmme.id/2026/07/29/jmef-sinta2.html"><![CDATA[<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>]]></content><author><name>andiko-krisdiawan</name></author><category term="achievement" /><category term="journal" /><summary type="html"><![CDATA[Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></summary></entry></feed>

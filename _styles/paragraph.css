@@ -4,4 +4,9 @@ p {
   line-height: var(--spacing);
 }
 
+.intro {
+  font-size: 1.2rem;
+  text-align: center;
+}
+
 /*# sourceMappingURL=paragraph.css.map */
