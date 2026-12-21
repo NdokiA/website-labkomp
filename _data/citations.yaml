@@ -1,291 +1,1522 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
-- id: doi:10.1093/molbev/msag265
-  title: pendingpublications
-  authors: []
-  publisher: ''
-  date: ''
-  link: https://doi.org/hcpr59
-  orcid: 0000-0002-4655-3773
+- id: doi:10.3390/alloys5040026
+  title: Simple Stacking Ensemble Machine Learning Approach for Vickers Hardness Prediction
+    of Arc Vacuum Melted High-Entropy Alloys
+  authors:
+  - Andiko Putra Pratama Krisdiawan
+  - Rio Sudwitama Persadanta Kaban
+  - Andreas Frederico
+  - Agrin Febrian Pradana
+  - Celfien Septian Widya Pratama
+  - Jaka Fajar Fatriansyah
+  publisher: Alloys
+  date: '2026-10-12'
+  link: https://doi.org/hcnnf8
+  orcid: 0000-0003-3095-7658
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1016/j.patter.2026.101514
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
+- id: doi:10.3390/met15050565
+  title: "Physical Property Prediction of High-Temperature Nickel and Iron\u2013Nickel\
+    \ Superalloys Using Direct and Inverse Composition Machine Learning Models"
   authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: Patterns
-  date: '2026-05-01'
-  link: https://doi.org/hbvg3p
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2025.06.19.660613
-  title: Scalable data harmonization for single-cell image-based profiling with CytoTable
-  authors:
-  - Dave Bunten
-  - Jenna Tomkinson
-  - Erik Serrano
-  - Michael J. Lippincott
-  - Kenneth I. Brewer
-  - Vince Rubinetti
-  - Faisal Alquaddoomi
-  - Gregory P. Way
-  publisher: openRxiv
-  date: '2025-06-25'
-  link: https://doi.org/g9rfr3
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1093/nar/gkad1082
-  title: "The Monarch Initiative in 2024: an analytic platform integrating phenotypes,\
-    \ genes\_and diseases across species"
-  authors:
-  - Tim E Putman
-  - Kevin Schaper
-  - Nicolas Matentzoglu
-  - "Vincent\_P Rubinetti"
-  - "Faisal\_S Alquaddoomi"
-  - Corey Cox
-  - J Harry Caufield
-  - Glass Elsarboukh
-  - Sarah Gehrke
-  - Harshad Hegde
-  - "Justin\_T Reese"
-  - Ian Braun
-  - "Richard\_M Bruskiewich"
-  - Luca Cappelletti
-  - Seth Carbon
-  - "Anita\_R Caron"
-  - "Lauren\_E Chan"
-  - "Christopher\_G Chute"
-  - "Katherina\_G Cortes"
-  - "Vin\xEDcius De\_Souza"
-  - Tommaso Fontana
-  - "Nomi\_L Harris"
-  - "Emily\_L Hartley"
-  - Eric Hurwitz
-  - "Julius\_O B Jacobsen"
-  - Madan Krishnamurthy
-  - "Bryan\_J Laraway"
-  - "James\_A McLaughlin"
-  - "Julie\_A McMurry"
-  - "Sierra\_A T Moxon"
-  - "Kathleen\_R Mullen"
-  - "Shawn\_T O\u2019Neil"
-  - "Kent\_A Shefchek"
-  - Ray Stefancsik
-  - Sabrina Toro
-  - "Nicole\_A Vasilevsky"
-  - "Ramona\_L Walls"
-  - "Patricia\_L Whetzel"
-  - David Osumi-Sutherland
-  - Damian Smedley
-  - "Peter\_N Robinson"
-  - "Christopher\_J Mungall"
-  - "Melissa\_A Haendel"
-  - "Monica\_C Munoz-Torres"
-  publisher: Nucleic Acids Research
-  date: '2023-11-24'
-  link: https://doi.org/gs6kmr
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2023.10.11.560955
-  title: Integration of 168,000 samples reveals global patterns of the human gut microbiome
-  authors:
-  - Richard J. Abdill
-  - Samantha P. Graham
-  - Vincent Rubinetti
-  - Frank W. Albert
-  - Casey S. Greene
-  - Sean Davis
-  - Ran Blekhman
-  publisher: openRxiv
-  date: '2023-10-11'
-  link: https://doi.org/gsvf5z
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1093/nar/gkad289
-  title: 'MyGeneset.info: an interactive and programmatic platform for community-curated
-    and user-created collections of genes'
-  authors:
-  - Ricardo Avila
-  - Vincent Rubinetti
-  - Xinghua Zhou
-  - Dongbo Hu
-  - Zhongchao Qian
-  - Marco Alvarado Cano
-  - Everaldo Rodolpho
-  - Ginger Tsueng
-  - Casey Greene
-  - Chunlei Wu
-  publisher: Nucleic Acids Research
-  date: '2023-04-18'
-  link: https://doi.org/gr5hb5
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2023.01.05.522941
-  title: Hetnet connectivity search provides rapid insights into how two biomedical
-    entities are related
-  authors:
-  - Daniel S. Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J. Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N. Nicholson
-  - Yun Hao
-  - Blair D. Sullivan
-  - Michael W. Nagle
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2023-01-07'
-  link: https://doi.org/grmcb9
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1093/gigascience/giad047
-  title: Hetnet connectivity search provides rapid insights into how biomedical entities
-    are related
-  authors:
-  - Daniel S Himmelstein
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Kyle Kloster
-  - Benjamin J Heil
-  - Faisal Alquaddoomi
-  - Dongbo Hu
-  - David N Nicholson
-  - Yun Hao
-  - Blair D Sullivan
-  - Michael W Nagle
-  - Casey S Greene
-  publisher: GigaScience
-  date: '2022-12-28'
-  link: https://doi.org/gsd85n
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2022.02.18.461833
-  title: 'MolEvolvR: A web-app for characterizing proteins using molecular evolution
-    and phylogeny'
-  authors:
-  - Faisal S Alquaddoomi
-  - Joseph T Burke
-  - Lo Sosinski
-  - David A Mayer
-  - Evan P Brenner
-  - Samuel Z Chen
-  - Jacob D Krol
-  - Ethan P Wolfe
-  - Vincent P Rubinetti
-  - Shaddai Amolitos
-  - Kellen M Reason
-  - John B Johnston
-  - Janani Ravi
-  publisher: openRxiv
-  date: '2022-02-22'
-  link: https://doi.org/gstx7j
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1186/s13059-020-02021-3
-  title: Compressing gene expression data using multiple latent space dimensionalities
-    learns complementary biological representations
-  authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: Genome Biology
-  date: '2020-05-11'
-  link: https://doi.org/gg2mjh
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1371/journal.pcbi.1007128
-  title: Open collaborative writing with Manubot
-  authors:
-  - Daniel S. Himmelstein
-  - Vincent Rubinetti
-  - David R. Slochower
-  - Dongbo Hu
-  - Venkat S. Malladi
-  - Casey S. Greene
-  - Anthony Gitter
-  publisher: PLOS Computational Biology
-  date: '2020-12-04'
-  link: https://doi.org/c7np
-  orcid: 0000-0002-4655-3773
+  - Jaka Fajar Fatriansyah
+  - Dzaky Iman Ajiputro
+  - Agrin Febrian Pradana
+  - Rio Sudwitama Persadanta Kaban
+  - Andreas Federico
+  - Muhammad Anis
+  - Dedi Priadi
+  - Nicolas Gascoin
+  publisher: Metals
+  date: '2025-05-21'
+  link: https://doi.org/hcx824
+  orcid: 0000-0003-3095-7658
   plugin: sources.py
   file: sources.yaml
-  type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed
-    do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-  - type: manubot
-    link: https://greenelab.github.io/meta-review/
-  - type: source
-    text: Manuscript Source
-    link: https://github.com/greenelab/meta-review
-  - type: website
-    link: http://manubot.org/
-  tags:
-  - open science
-  - collaboration
-  repo: greenelab/meta-review
-- id: doi:10.1101/573782
-  title: Sequential compression of gene expression across dimensionalities and methods
-    reveals no single best method or dimensionality
+- id: doi:10.3390/polym16172464
+  title: Prediction of Glass Transition Temperature of Polymers Using Simple Machine
+    Learning
   authors:
-  - Gregory P. Way
-  - Michael Zietz
-  - Vincent Rubinetti
-  - Daniel S. Himmelstein
-  - Casey S. Greene
-  publisher: openRxiv
-  date: '2019-03-11'
-  link: https://doi.org/gfxjxf
-  orcid: 0000-0002-4655-3773
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1016/j.csbj.2020.05.017
-  title: Constructing knowledge graphs and their biomedical applications
+  - Jaka Fajar Fatriansyah
+  - Baiq Diffa Pakarti Linuwih
+  - Yossi Andreano
+  - Intan Septia Sari
+  - Andreas Federico
+  - Muhammad Anis
+  - Siti Norasmah Surip
+  - Mariatti Jaafar
+  publisher: Polymers
+  date: '2024-08-29'
+  link: https://doi.org/hcx825
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0115815
+  title: Design of graphical user interface (GUI) based on R for gas pipeline failure
+    risk estimation due to uniform corrosion using the Monte Carlo method
   authors:
-  - David N. Nicholson
-  - Casey S. Greene
-  publisher: Computational and Structural Biotechnology Journal
+  - Jaka Fajar Fatriansyah
+  - Muhammad Candraditya Luki Pradipta
+  - Luthfi Dali Ahmad
+  - Farhan Rama Digita
+  - Hanna Ovelia
+  - "Imam Abdillah Mas\u2019ud"
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx826
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0115818
+  title: Design of python-based graphical user interface (GUI) as software for estimating
+    risk of gas pipeline failure due to uniform corrosion using Monte Carlo method
+  authors:
+  - Luthfi Dali Ahmad
+  - Muhammad Candraditya Luki Pradipta
+  - Jaka Fajar Fatriansyah
+  - Farhan Rama Digita
+  - Hanna Ovelia
+  - "Imam Abdillah Mas\u2019ud"
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx829
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0115896
+  title: Molecular dynamics simulation of hydrogen adsorption on graphene oxide
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Billy Adhitya Ramadhan
+  - Donanta Dhaneswara
+  - Rahman Hadi
+  - Muhammad Zaky Rahmatullah
+  - Muhammad Ihsan Widyantoro
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx83b
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s11665-022-07292-4
+  title: Numerical Prediction of Austenite Grain Growth Characteristic of AISI O1
+    Alloy Steel
+  authors:
+  - Myrna Ariati Mochtar
+  - Jaka Fajar Fatriansyah
+  - Iping Suhariadi
+  - Valen Befri Harefa
+  publisher: Journal of Materials Engineering and Performance
+  date: '2022-09-16'
+  link: https://doi.org/hcx83c
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0115817
+  title: Observation of the effect of temperature and pressure on the hydrogen adsorption
+    on graphite through molecular dynamics calculation
+  authors:
+  - Muhammad Zaky Rahmatullah
+  - Jaka Fajar Fatriansyah
+  - Donanta Dhaneswara
+  - Rahman Hadi
+  - Billy Adhitya Ramadhan
+  - Muhammad Ihsan Widyantoro
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx83d
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jmrt.2023.04.065
+  title: "Prediction and optimization of mechanical properties of Ni based and Fe\u2013\
+    Ni based super alloys via neural network approach with alloying composition parameter"
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Iping Suhariadi
+  - Haya Ayu Fauziyyah
+  - Ibnu Rais Syukran
+  - Fernanda Hartoyo
+  - Donanta Dhaneswara
+  - Zainovia Lockman
+  - Andrian Fauzi
+  - Muhammad Syaikh Rohman
+  publisher: Journal of Materials Research and Technology
+  date: '2023-05-01'
+  link: https://doi.org/hcx83f
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0114958
+  title: The effects of thermal treatment on Badau Belitung kaolin as potential zeolite
+    raw materials
+  authors:
+  - Farid Mifthahul Rozaq
+  - Ratu Ulfiati
+  - Sri Harjanto
+  - Muhammad Ara Alif Putra
+  - Jaka Fajar Fatriansyah
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx83g
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.matpr.2023.02.312
+  title: Weibull distribution optimization for piping risk calculation due to uniform
+    corrosion using Monte Carlo method
+  authors:
+  - Fernanda Hartoyo
+  - Gabriella Pasya Irianti
+  - Jaka Fajar Fatriansyah
+  - Hanna Ovelia
+  - Imam Abdillah Mas'ud
+  - Farhan Rama Digita
+  - Andrian Fauzi
+  - Muhammad Anis
+  publisher: 'Materials Today: Proceedings'
+  date: '2023-01-01'
+  link: https://doi.org/hcx83h
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5109/4774236
+  title: Detection of Asphalt Pavement Segregation Using Machine Learning Linear and
+    Quadratic Discriminant Analyses
+  authors:
+  - Austin Arunika
+  - ' Jaka Fajar Fatriansyah'
+  - ' Venia Andira Ramadheena'
+  publisher: Evergreen
+  date: '2022-03-01'
+  link: https://doi.org/hcx83j
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.matlet.2022.132294
+  title: 'Isothermal crystallization kinetics and mechanical properties of PLA/Kenaf
+    biocomposite: Comparison between alkaline treated kenaf core and bast reinforcement'
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Siti Norasmah Surip
+  - Wan Nor Raihan Wan Jaafar
+  - Agita Phasa
+  - Mohd Khairun Anwar Uyup
+  - Iping Suhariadi
+  publisher: Materials Letters
+  date: '2022-07-01'
+  link: https://doi.org/hcx83k
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.matlet.2021.131620
+  title: Low-temperature deposition of CuAl2O4 thin film photocatalyst by ultrasonic
+    spray pyrolysis
+  authors:
+  - Iping Suhariadi
+  - Yudi Rahmawan
+  - Diva A.M. Muyassiroh
+  - Muhammad A. Barrinaya
+  - Jaka F. Fatriansyah
+  publisher: Materials Letters
+  date: '2022-03-01'
+  link: https://doi.org/hcx83m
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5109/4774229
+  title: Mechanical Property Prediction of Poly(Lactic Acid) Blends Using Deep Neural
+    Network
+  authors:
+  - ' Jaka Fajar Fatriansyah'
+  - ' Siti Norasmah Surip'
+  - Fernanda Hartoyo
+  publisher: Evergreen
+  date: '2022-03-01'
+  link: https://doi.org/hcx83n
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1155/2022/7254990
+  title: Molecular Docking and Molecular Dynamics Simulation of Fisetin, Galangin,
+    Hesperetin, Hesperidin, Myricetin, and Naringenin against Polymerase of Dengue
+    Virus
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Raihan Kenji Rizqillah
+  - Muhammad Yusup Yandi
+  publisher: Journal of Tropical Medicine
+  date: '2022-03-20'
+  link: https://doi.org/hcx83p
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1155/2022/1178228
+  title: Molecular Dynamics Simulation of Ligands from Anredera cordifolia (Binahong)
+    to the Main Protease (Mpro) of SARS-CoV-2
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Ara Gamaliel Boanerges
+  - Syarafina Ramadhanisa Kurnianto
+  - Agrin Febrian Pradana
+  - ' Fadilah'
+  - Siti Norasmah Surip
+  publisher: Journal of Tropical Medicine
+  date: '2022-11-22'
+  link: https://doi.org/g97mg9
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jksus.2021.101707
+  title: Molecular docking and dynamics studies on propolis sulabiroin-A as a potential
+    inhibitor of SARS-CoV-2
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Raihan Kenji Rizqillah
+  - Muhamad Yusup Yandi
+  - ' Fadilah'
+  - Muhamad Sahlan
+  publisher: Journal of King Saud University - Science
+  date: '2022-01-01'
+  link: https://doi.org/grphpk
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5109/4774221
+  title: Potential Use of Corn Cob Waste as the Base Material of Silica Thin Films
+    for Anti-Reflective Coatings
+  authors:
+  - ' Hudzaifah Al Hijri'
+  - ' Jaka Fajar Fatriansyah'
+  - Nofrijon Sofyan
+  - Donanta Dhaneswara
+  publisher: Evergreen
+  date: '2022-03-01'
+  link: https://doi.org/hcx83q
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.jclepro.2022.131974
+  title: Spherical SBA-16 particles synthesized from rice husk ash and corn cob ash
+    for efficient organic dye adsorbent
+  authors:
+  - Donanta Dhaneswara
+  - Henny Shinta Marito
+  - Jaka Fajar Fatriansyah
+  - Nofrijon Sofyan
+  - Damar Rastri Adhika
+  - Iping Suhariadi
+  publisher: Journal of Cleaner Production
+  date: '2022-07-01'
+  link: https://doi.org/gwjm3w
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v13i4.5150
+  title: Synthesis and Characterization ZSM-5 Based on Kaolin as a Catalyst for Catalytic
+    Cracking of Heavy Distillate
+  authors:
+  - Ratu Ulfiati
+  - Donanta Dhaneswara
+  - Sri Harjanto
+  - Jaka Fajar Fatriansyah
+  publisher: International Journal of Technology
+  date: '2022-10-04'
+  link: https://doi.org/hcx83r
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v12i5.5283
+  title: 'Green Campus Design for National Institute of Science and Technology: Implementing
+    UI GreenMetric Criteria to Create Environmentally Friendly and Sustainable Campus'
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Fahmi Alam Abdillah
+  - Fathur Rahman Alfarizi
+  publisher: International Journal of Technology
+  date: '2021-12-07'
+  link: https://doi.org/hcx83s
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.heliyon.2021.e08528
+  title: Simple molecular dynamics simulation of hydrogen adsorption on ZSM 5, graphite
+    nanofiber, graphene oxide framework, and reduced graphene oxide
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Donanta Dhaneswara
+  - Iping Suhariadi
+  - Muhammad Ihsan Widyantoro
+  - Billy Adhitya Ramadhan
+  - Muhammad Zaky Rahmatullah
+  - Rahman Hadi
+  publisher: Heliyon
+  date: '2021-12-01'
+  link: https://doi.org/hcx83t
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1742-6596/2070/1/012045
+  title: The effect of temperature and pressure on nitrogen adsorption in amorphous
+    silica
+  authors:
+  - J. F. Fatriansyah
+  - D. Dhaneswara
+  - F. R. Kuskendrianto
+  - M. H. Abdurrahman
+  - M. B. Yusuf
+  - F. A. Abdillah
+  publisher: 'Journal of Physics: Conference Series'
+  date: '2021-11-01'
+  link: https://doi.org/hcx83v
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/www.scientific.net/MSF.1009.83
+  title: Hydrogen Adsorption Phenomena Simulation of ZSM-5 Zeolite Using Molecular
+    Dynamics Method
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhammad Ihsan Widyantoro
+  publisher: Materials Science Forum
+  date: '2020-08-28'
+  link: https://doi.org/hcx83w
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0015814
+  title: Kinetics of catalytic pyrolysis of polyethylene terephthalate (PET) plastic
+    polymer with zeolite
+  authors:
+  - Agus Paul Setiawan Kaban
+  - Naufal Ghifari Rahmat
+  - Jaka Fajar Fatriansyah
+  publisher: AIP Conference Proceedings
   date: '2020-01-01'
-  link: https://doi.org/gg7m48
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+  link: https://doi.org/hcx83x
+  orcid: 0000-0003-3095-7658
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.7554/eLife.32822
-  title: Sci-Hub provides access to nearly all scholarly literature
+- id: doi:10.4028/www.scientific.net/MSF.1000.31
+  title: Optimizing Performance of ZnO Nanorod and Activated Carbon as a Composite
+    Anode for Lithium-Ion Batteries
   authors:
-  - Daniel S Himmelstein
-  - Ariel Rodriguez Romero
-  - Jacob G Levernier
-  - Thomas Anthony Munro
-  - Stephen Reid McLaughlin
-  - Bastian Greshake Tzovaras
-  - Casey S Greene
-  publisher: eLife
-  date: '2018-03-01'
-  link: https://doi.org/ckcj
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+  - Bambang Priyono
+  - Ananta Riezky Bachtiar
+  - Hugo Abraham
+  - Mohammad Ridho Nugraha
+  - Faizah Faizah
+  - Anne Zulfia
+  - Jaka Fajar Fatriansyah
+  - Achmad Subhan
+  publisher: Materials Science Forum
+  date: '2020-07-03'
+  link: https://doi.org/hcx83z
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/www.scientific.net/MSF.1000.331
+  title: Study of Zeolite Usage in Thermal Degradation Process of Polypropylene Pyrolysis
+  authors:
+  - Naufal Ghifari Rahmat
+  - Fajar Fatriansyah Jaka
+  - Donanta Dhaneswara
+  - Agus Paul Setiawan Kaban
+  publisher: Materials Science Forum
+  date: '2020-07-03'
+  link: https://doi.org/hcx832
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v11i1.3335
+  title: 'Synthesis of Amorphous Silica from Rice Husk Ash: Comparing HCl and CH3COOH
+    Acidification Methods and Various Alkaline Concentrations'
+  authors:
+  - Donanta Dhaneswara
+  - Jaka Fajar Fatriansyah
+  - Frans Wensten Situmorang
+  - Alfina Nurul Haqoh
+  publisher: International Journal of Technology
+  date: '2020-01-24'
+  link: https://doi.org/hcx833
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/833/1/012066
+  title: The Effect of Acid Type in Mechanochemical Treatment of Rice Husk Ash for
+    Concrete Application
+  authors:
+  - J F Fatriansyah
+  - S A Khairunnisa
+  - D Dhaneswara
+  - M Z Rahmatullah
+  - B A Ramadhan
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2020-05-01'
+  link: https://doi.org/hcx834
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/www.scientific.net/KEM.841.312
+  title: The Effect of Calcination Temperature on Metakaolin Characteristic Synthesized
+    from Badau Belitung Kaolin
+  authors:
+  - Ratu Ulfiati
+  - Donanta Dhaneswara
+  - Fajar Fatriansyah Jaka
+  - Sri Harjanto
+  publisher: Key Engineering Materials
+  date: '2020-05-05'
+  link: https://doi.org/hcx835
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/578/1/012065
+  title: A comparative study between the addition of NH<sub>4</sub>Cl and KCl in NaNO<sub>3</sub>
+    and NaF-based degassers in aluminum casting
+  authors:
+  - D Dhaneswara
+  - J F Fatriansyah
+  - A R Basa
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-09-01'
+  link: https://doi.org/hcx836
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v10i5.2267
+  title: Crystallization Kinetics Study of Impact Polypropylene Copolymer with Kenaf
+    as Nucleating Agent and Reinforcement
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhammad  Joshua Yuriansyah Barmaki
+  - Rahma Lailani
+  - Mochamad Chalid
+  publisher: International Journal of Technology
+  date: '2019-10-30'
+  link: https://doi.org/hcx837
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/547/1/012037
+  title: Effect of Sodium Nitrate-Sodium Fluoride Ratio as Degasser in Al-7Si-2Cu
+    Casting Product
+  authors:
+  - Donanta Dhaneswara
+  - Jaka Fajar Fatriansyah
+  - Naila Hanandhira
+  - Agatha Rona Basa
+  - M. Reza Firmansyah
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-08-01'
+  link: https://doi.org/hcx838
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/578/1/012066
+  title: Effect of addition of sodium chloride in sodium nitrate-sodium fluoride-based
+    degasser in aluminum casting
+  authors:
+  - D Dhaneswara
+  - J F Fatriansyah
+  - M R Firmansyah
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-09-01'
+  link: https://doi.org/hcx839
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/1.5132651
+  title: Modeling of nitrogen adsorption phenomena in amorphous silica using molecular
+    dynamics method
+  authors:
+  - J. Fajar Fatriansyah
+  - D. Dhaneswara
+  - M. Hanif Abdurrahman
+  - Falah Riski Kuskendrianto
+  - M. Bachtiar Yusuf
+  publisher: AIP Conference Proceedings
+  date: '2019-01-01'
+  link: https://doi.org/hcx84b
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/478/1/012034
+  title: Molecular Dynamics Simulation of Hydrogen Adsorption on Silica
+  authors:
+  - J F Fatriansyah
+  - D Dhaneswara
+  - M H Abdurrahman
+  - F R Kuskendrianto
+  - M B Yusuf
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-02-26'
+  link: https://doi.org/hcx84c
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.22146/ijc.27195
+  title: Simulation of Melt Viscosity Effect on the Rate of Solidification in Polymer
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Hanindito Haidar Satrio
+  - Muhammad Joshua Yuriansyah Barmaki
+  - Arbi Irsyad Fikri
+  - Mochamad Chalid
+  publisher: Indonesian Journal of Chemistry
+  date: '2019-04-09'
+  link: https://doi.org/hcx84d
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/547/1/012038
+  title: Study of Si Surface Adsorption Towards Hydrogen Molecule
+  authors:
+  - D Dhaneswara
+  - J Fajar Fatriansyah
+  - M Bachtiar Yusuf
+  - M Hanif Abdurrahman
+  - F Riski Kuskendrianto
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-08-01'
+  link: https://doi.org/hcx84f
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/578/1/012063
+  title: Synthesis of silica from rice husk as cement substitution for high strength
+    concrete
+  authors:
+  - D Dhaneswara
+  - J F Fatriansyah
+  - D P Kusumawardhani
+  - S A Khairunnisa
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-09-01'
+  link: https://doi.org/hcx84g
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/547/1/012034
+  title: The Effect of Adding Synthesis Silica from Rice Husk as Cement Substitution
+    for High Strength Concrete
+  authors:
+  - J Fajar Fatriansyah
+  - D Dhaneswara
+  - S Aida Khairunnisa
+  - D Kusumawardhani
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-08-01'
+  link: https://doi.org/hcx84h
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/547/1/012032
+  title: 'The Study of Thermal Decomposition of Rice Husk in Silica Production: The
+    Effect of Hydrochloric Acid Leaching'
+  authors:
+  - D Dhaneswara
+  - J Fajar Fatriansyah
+  - A Kusuma Wardana
+  - A Nurul Haqoh
+  - S Aida Khairunnisa
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2019-08-01'
+  link: https://doi.org/hcx84j
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s40962-017-0173-4
+  title: 'Effect of Coating Layer of Sand Casting Mold in Thin-Walled Ductile Iron
+    Casting: Reducing the Skin Effect Formation'
+  authors:
+  - Donanta Dhaneswara
+  - Bambang Suharno
+  - Rianti Dewi S. Ariobimo
+  - Djodi Budi Sambodo
+  - Jaka Fajar Fatriansyah
+  publisher: International Journal of Metalcasting
+  date: '2017-09-18'
+  link: https://doi.org/g5x55v
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/www.scientific.net/MSF.923.56
+  title: "Effect of Arenga Pinnata \u201CIjuk\u201D Fiber as Nucleating Agent on Crystallization\
+    \ Kinetics of Impact Polypropylene Copolymer"
+  authors:
+  - Mochamad Chalid
+  - Evana Yuanita
+  - Ghiska Ramahdita
+  - Jaka Fajar Fatriansyah
+  publisher: Materials Science Forum
+  date: '2018-05-01'
+  link: https://doi.org/hcx84k
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1051/e3sconf/20186505008
+  title: Selective Adsorption of CPTMS-SBA-15 towards Zinc and Cadmium for Liquid
+    Waste Remediation
+  authors:
+  - Donanta Dhaneswara
+  - Dewantoro Adhy Putranto
+  - Muhammad Bachtiar
+  - Jaka Fajar Fatriansyah
+  publisher: E3S Web of Conferences
+  date: '2018-01-01'
+  link: https://doi.org/hcx84m
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/1.5030254
+  title: Study of crystallization kinetics of peek thermoplastics using Nakamura equation
+  authors:
+  - Mochamad Chalid
+  - Muhammad Joshua Y. B.
+  - Arbi Irsyad Fikri
+  - Noel Gregory
+  - Dedi Priadi
+  - Jaka Fajar Fatriansyah
+  publisher: AIP Conference Proceedings
+  date: '2018-01-01'
+  link: https://doi.org/hcx84n
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.22146/ijc.27176
+  title: Synthesis and Characterization of Lignin-Based Polyurethane as a Potential
+    Compatibilizer
+  authors:
+  - Salma Ilmiati
+  - Jana Hafiza
+  - Jaka Fajar Fatriansyah
+  - Elvi Kustiyah
+  - Mochamad Chalid
+  publisher: Indonesian Journal of Chemistry
+  date: '2018-08-30'
+  link: https://doi.org/hcx84p
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1051/e3sconf/20186505007
+  title: The Adsorption of Copper by SBA-15-CPTMS Mesoporous for Water Remediation
+  authors:
+  - Donanta Dhaneswara
+  - Farhan Delayori
+  - Siti Utami
+  - Falah Riski Kuskendrianto
+  - Muhammad Hanif Abdurrahman
+  - Jaka Fajar Fatriansyah
+  publisher: E3S Web of Conferences
+  date: '2018-01-01'
+  link: https://doi.org/hcx84q
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1051/e3sconf/20186505016
+  title: The Comparative Study of Pure Mesoporous Silica SBA-15 and CPTMS-SBA-15 Adsorption
+    of Pb Heavy Metal
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Donanta Dhaneswara
+  - Frans Wensten Situmorang
+  - Aloysius Brahmarsi
+  - Farhan Delayori
+  - Utami A.A. Siti
+  - Dessy Prawesti Kusumawardhani
+  publisher: E3S Web of Conferences
+  date: '2018-01-01'
+  link: https://doi.org/hcx84r
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1742-6596/1011/1/012017
+  title: 'The Effect of Pluronic 123 Surfactant concentration on The N<sub>2</sub>
+    Adsorption Capacity of Mesoporous Silica SBA-15: Dubinin-Astakhov Adsorption Isotherm
+    Analysis'
+  authors:
+  - Donanta Dhaneswara
+  - A. A. A. Siti Agustina
+  - P. Dewantoro Adhy
+  - Farhan Delayori
+  - Jaka Fajar Fatriansyah
+  publisher: 'Journal of Physics: Conference Series'
+  date: '2018-04-01'
+  link: https://doi.org/g7j2pz
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/299/1/012063
+  title: The Role of Modification SBA-15 Mesoporous Silica with CPTMS in Cd Adsorptions
+  authors:
+  - Donanta Dhaneswara
+  - Jaka Fajar Fatriansyah
+  - Aloysius Brahmarsi Mahagnyana
+  - Farhan Delayori
+  - Dewanto Adhy Putranto
+  - Siti Utami Agustina Adriyani Anwar
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2018-01-01'
+  link: https://doi.org/hcx84s
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v9i5.2031
+  title: 'The Hydrogen Adsorption Behavior of Mechano-Chemically Activated Carbon
+    from Indonesian Low-rank Coal: Coupled Langmuir and Dubinin-Astakhov Isotherm
+    Model Analysis'
+  authors:
+  - Sri Harjanto
+  - Jaka Fajar Fatriansyah
+  - Latifa Nuraini Noviana
+  - Stefanno Widy Yunior
+  publisher: International Journal of Technology
+  date: '2018-10-24'
+  link: https://doi.org/hcx84t
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/www.scientific.net/MSF.929.50
+  title: The Preparation of Activated Carbon from Coconut Shell Charcoal by Novel
+    Mechano-Chemical Activation
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Tryatmaja Matari
+  - Sri Harjanto
+  publisher: Materials Science Forum
+  date: '2018-08-27'
+  link: https://doi.org/hcx84v
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1757-899X/285/1/012032
+  title: The structure heterogeneity of silica mesopores of Sba-15 in respect to the
+    pluronic 123 template concentration
+  authors:
+  - D Dhaneswara
+  - J F Fatriansyah
+  - D A Putranto
+  - S A A Utami
+  - F Delayori
+  publisher: 'IOP Conference Series: Materials Science and Engineering'
+  date: '2018-01-01'
+  link: https://doi.org/hcx84w
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v8i7.707
+  title: An Investigation of the Melting Temperature Effect on the Rate of Solidification
+    in Polymer using a Modified Phase Field Model
+  authors:
+  - Mochamad Chalid
+  - Arbi Irsyad Fikri
+  - Hanindito Haidar Satrio
+  - Muhammad Joshua Y.B.
+  - Jaka Fajar Fatriansyah
+  publisher: International Journal of Technology
+  date: '2017-12-26'
+  link: https://doi.org/hcx84x
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s10955-016-1606-9
+  title: The Effect of the Chirality on the Fluctuation of Liquid Crystal
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Yusril Yusuf
+  publisher: Journal of Statistical Physics
+  date: '2016-08-31'
+  link: https://doi.org/f86bw7
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevE.91.042508
+  title: Electric-field-induced flow-aligning state in a nematic liquid crystal
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Hiroshi Orihara
+  publisher: Physical Review E
+  date: '2015-04-30'
+  link: https://doi.org/f7m53j
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevE.90.032504
+  title: Nonequilibrium steady-state response of a nematic liquid crystal under simple
+    shear flow and electric fields
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Yuji Sasaki
+  - Hiroshi Orihara
+  publisher: Physical Review E
+  date: '2014-09-19'
+  link: https://doi.org/hcx84z
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1103/PhysRevE.88.012510
+  title: 'Dynamical properties of nematic liquid crystals subjected to shear flow
+    and magnetic fields: Tumbling instability and nonequilibrium fluctuations'
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Hiroshi Orihara
+  publisher: Physical Review E
+  date: '2013-07-30'
+  link: https://doi.org/f5dwzr
+  orcid: 0000-0003-3095-7658
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0179523
+  title: Life cycle assessment (LCA) score prediction using deep learning on detergent
+    plastic packing products
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Anisa Rahmania Putri
+  - Fernanda Hartoyo
+  - Agrin Febrian Pradana
+  - Andrian Fauzi
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx88d
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1748-605X/ad7e92
+  title: 'Electrospun polyvinyl alcohol nanofiber scaffolds incorporated strontium-substituted
+    hydroxyapatite from sand lobster shells: synthesis, characterization, and in vitro
+    biological properties'
+  authors:
+  - Arian Hermawan Diputra
+  - I Kadek Hariscandra Dinatha
+  - Nilam Cahyati
+  - Jaka Fajar Fatriansyah
+  - Muhamad Taufik
+  - ' Hartatiek'
+  - Yusril Yusuf
+  publisher: Biomedical Materials
+  date: '2024-10-07'
+  link: https://doi.org/hcx88f
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0198671
+  title: Molecular docking simulation of copper oxide and zinc oxide nanoparticles
+    toward target enzyme SARS-CoV-2 Rdrp
+  authors:
+  - Syarafina Ramadhanisa Kurnianto
+  - Ara Gamaliel Boanerges Simarmata
+  - Jaka Fajar Fatriansyah
+  - Muhammad Anis
+  - Raihan Kenji Rizqillah
+  - Muhammad Ariq Yasin
+  publisher: AIP Conference Proceedings
+  date: '2024-01-01'
+  link: https://doi.org/hcx88g
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.4028/p-oVn1R2
+  title: Progress in Biomass-Based Electrospun Nanofibers in Bio-Medical Application
+  authors:
+  - Siti Norasmah Surip
+  - M.Z.U.M. Faiz Liew
+  - Khairunnadim Ahmad Sekak
+  - Wan Nor Raihan Wan Jaafar
+  - Jaka Fajar Fatriansyah
+  publisher: Key Engineering Materials
+  date: '2024-12-03'
+  link: https://doi.org/hcx88h
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.rechem.2025.102701
+  title: The prediction of hydroxyapatite crystallinity under various ion doping using
+    machine learning
+  authors:
+  - Agrin Febrian Pradana
+  - Intan Septia Sari
+  - Andreas Federico
+  - Rio Sudwitama Persadanta Kaban
+  - Yusril Yusuf
+  - Donanta Dhaneswara
+  - Muhammad Taufik
+  - ' Hartatiek'
+  - Iis Sopyan
+  - Jaka Fajar Fatriansyah
+  publisher: Results in Chemistry
+  date: '2025-11-01'
+  link: https://doi.org/hcx88j
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1155/amse/5775202
+  title: "Subcritical Thermal Degradation of SA210 Grade A1 Ferritic\u2013Pearlitic\
+    \ Steel: Microstructural Evolution, Hardness Loss, and Strength Reduction"
+  authors:
+  - Rio Pudjidarma Santoso
+  - Winarto Winarto
+  - Jaka Fajar Fatriansyah
+  publisher: Advances in Materials Science and Engineering
+  date: '2026-01-01'
+  link: https://doi.org/hcx88k
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.3144/expresspolymlett.2023.71
+  title: Fine-tuning optimization of poly lactic acid impact strength with variation
+    of plasticizer using simple supervised machine learning methods
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Elvi Kustiyah
+  - Siti Norasmah Surip
+  - Andreas Federico
+  - Agrin Febrian Pradana
+  - Aniek Sri Handayani
+  - Mariatti Jaafar
+  - Donanta Dhaneswara
+  publisher: Express Polymer Letters
+  date: '2023-01-01'
+  link: https://doi.org/hcx88m
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.nxmate.2026.103167
+  title: "Predicting CO\u2082 adsorption in Cu- and Zn-metal-organic frameworks using\
+    \ a permutation-invariant deep learning framework"
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Rayhan Hagel Safa
+  - Sharen Ardyana Khintani
+  - Andiko Putra Pratama Krisdiawan
+  - Agrin Febrian Pradana
+  - Rama Oktavian
+  - Agus Setiawan
+  - Ratna Ediati
+  - Siti Norasmah Surip
+  publisher: Next Materials
+  date: '2026-10-01'
+  link: https://doi.org/hcx88n
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ISRITI68345.2025.11393419
+  title: Machine Learning-Assisted Screening of Pyrimidine-Pyrazole Derivatives as
+    Steel Corrosion Inhibitors in Hydrochloric Solution
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhammad Ali Yafi Rizky
+  - Rio Sudwitama Persadanta Kaban
+  - Muhammad Rakha Alfarabi
+  - Sharen Ardyana Khintani
+  - Rayhan Hagel Safa
+  publisher: 2025 8th International Seminar on Research of Information Technology
+    and Intelligent Systems (ISRITI)
+  date: '2025-12-11'
+  link: https://doi.org/hcx88p
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1361-651X/acda4e
+  title: Composition-based aluminum alloy selection using an artificial neural network
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Raihan Kenji Rizqillah
+  - Iping Suhariadi
+  - Andreas Federico
+  - Ade Kurniawan
+  publisher: Modelling and Simulation in Materials Science and Engineering
+  date: '2023-06-12'
+  link: https://doi.org/gtdzbf
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.talo.2025.100501
+  title: Impact of atmospheric pressure DBD plasma treatment on the biodegradability,
+    hydrophilicity, and mechanical properties of PVA/PEG/Chitosan/HA nanofibers for
+    bone tissue engineering
+  authors:
+  - ' Hartatiek'
+  - M.I. Wuriantika
+  - ' Yudyanto'
+  - A. Taufiq
+  - M. Diantoro
+  - Y. Yusuf
+  - M. Taufik
+  - J.F. Fatriansyah
+  publisher: Talanta Open
+  date: '2025-12-01'
+  link: https://doi.org/hcx88q
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1051/bioconf/20214107002
+  title: "In silico molecular docking and molecular dynamics examination of Andrographis\
+    \ paniculata compounds of Andrographolide, Neoandrographolide, and 5-hydroxy-7,8,2\u2019\
+    ,3\u2019-tetramethoxyflavone inhibition activity to SARS-CoV-2 main protease"
+  authors:
+  - Raihan Kenji Rizqillah
+  - Jaka Fajar Fatriansyah
+  - ' Fadilah'
+  - ' Sulhadi'
+  - Siti Wahyuni
+  - Muhammad Arif Sudirman
+  - Helya Chafshoh Nafisah
+  - Sukma Dewi Lestari
+  publisher: BIO Web of Conferences
+  date: '2021-01-01'
+  link: https://doi.org/hcx88s
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0144032
+  title: Cleaning flux based on sodium sulfate and sodium chloride as an oxide inclusion
+    cleaner in AC3A aluminum smelting recycling
+  authors:
+  - Donanta Dhaneswara
+  - Muhammad Nagieb Alaydrus
+  - Jaka Fajar Fatriansyah
+  - Mohamad Churiyanto
+  publisher: AIP Conference Proceedings
+  date: '2024-01-01'
+  link: https://doi.org/hcx88t
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ACCESS.2026.3722570
+  title: "Deep Learning-Based Generation of Lead-Free Organic\u2013Inorganic Hybrid\
+    \ Halide Perovskite Materials Using Conditional Variational Autoencoders"
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Helya Chafshoh Nafisah
+  - Fernanda Hartoyo
+  - Gilbert Lesmana
+  - Iping Suhariadi
+  - Agrin Febrian Pradana
+  - Andiko Putra Pratama Krisdiawan
+  - Andreas Federico
+  - Zainovia Lockman
+  - Donanta Dhaneswara
+  - Su-Mi Hur
+  - Ping Fang
+  - Eny Kusrini
+  - Reza Miftahul Ulum
+  - Damar Rastri Adhika
+  - Iman Santoso
+  publisher: IEEE Access
+  date: '2026-01-01'
+  link: https://doi.org/hcx88v
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.52711/0974-360X.2026.00402
+  title: 'Molecular Interactions in Adenomyosis:  Inflammation Modulation and Tissue
+    Injury Repair with Centella asiatica extract'
+  authors:
+  - Puspita Eka Wuyung
+  - Linda Erlina
+  - Luluk Yunaini
+  - Ria Kodariah
+  - Ari Estuningtyas
+  - Sri Suciati Ningsih
+  - Jaka Fajar Fatriansyah
+  - Fadilah Fadilah
+  publisher: Research Journal of Pharmacy and Technology
+  date: '2026-06-05'
+  link: https://doi.org/hcx88w
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0178975
+  title: Life cycle assessment (LCA) score prediction of laminated foil packaging
+    by the implementation of deep learning
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Agrin Febrian Pradana
+  - Jonathan Boas Torang Siregar
+  - Dwi Marta Nurjaya
+  - Muhammad Anis
+  - Dedi Priadi
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx88x
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/BIOXPLORE68070.2026.11709912
+  title: Dengue Virus Type-2 Flavonoid Docking Score Prediction Using Machine Learning
+    Models with Different Molecular Descriptor Types
+  authors:
+  - Alifian Atras Timur
+  - Faaza Nazheefa Irvyant
+  - Ahmad Fariz
+  - Agrin Febrian Pradana
+  - Tiara Nafiza Romdloni
+  - Jaka Fajar Fatriansyah
+  publisher: 2026 Conference on Bioinformatics, Biomedical Engineering, and Biotechnology
+    Exploring New Frontiers in Healthcare (BIOXPLORE)
+  date: '2026-08-01'
+  link: https://doi.org/hcx88z
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/978-981-99-5567-1_2
+  title: Morphology, Isothermal Crystallization Kinetics and Mechanical Properties
+    of Polyvinyl Alcohol/Aloe Vera Electrospun Nanofibers
+  authors:
+  - Siti Norasmah Surip
+  - Jaka Fajar Fatriansyah
+  - Khairunnadim Ahmad Sekak
+  - Nur Areisman Mohd Salleh
+  - Andreas Federico
+  - Nur Athirah Abdullah Shukry
+  publisher: Springer Proceedings in Materials
+  date: '2023-01-01'
+  link: https://doi.org/hcx882
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.58915/ijneam.v18iDecember.2827
+  title: Development and Characterisation of Nano Bioplastic Infused with Lemongrass
+    Essential Oil for Fruit Packaging Application
+  authors:
+  - ' Siti Norasmah Surip'
+  - ' Nik Syazwani Nik Ahmad'
+  - ' Ing Kong'
+  - ' Jaka Fajar Fatriansyah'
+  publisher: International Journal of Nanoelectronics and Materials (IJNeaM)
+  date: '2025-12-31'
+  link: https://doi.org/hcx883
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1088/1361-651X/ad4574
+  title: "Reply to comment on \u2018Composition-based aluminum alloy selection using\
+    \ an artificial neural network\u2019"
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Raihan Kenji Rizqillah
+  - Iping Suhariadi
+  - Andreas Federico
+  - Ade Kurniawan
+  publisher: Modelling and Simulation in Materials Science and Engineering
+  date: '2024-05-08'
+  link: https://doi.org/hcx884
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1007/s11356-025-37192-8
+  title: Sonochemically assisted synthesis of geothermal silica scaling-derived mesoporous
+    silica as a green adsorbent for bisphenol A
+  authors:
+  - ' Muflikhah'
+  - Andreas Federico
+  - Ahmad Nabil Shahab
+  - Arum Patriati
+  - Jaka Fajar Fatriansyah
+  - Anggoro Tri Mursito
+  - Siriwat Soontaranon
+  - Indri Badria Adilina
+  - Andon Insani
+  - Donanta Dhaneswara
+  publisher: Environmental Science and Pollution Research
+  date: '2025-11-27'
+  link: https://doi.org/hcx885
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.rineng.2025.107350
+  title: A machine learning framework for screening phenyl phthalimide derivatives
+    as corrosion inhibitors based on dataset generated by DFT and molecular dynamics
+    simulations
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Irma Hartia Tihara
+  - Mohammad Rayhan Ramadano
+  - Andreas Federico
+  - Agrin Febrian Pradana
+  - Siti Norasmah Surip
+  - Nicolas Gascoin
+  publisher: Results in Engineering
+  date: '2025-12-01'
+  link: https://doi.org/hcx886
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0144537
+  title: Pavement segregation detection using support vector machine
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Christofer Kevin
+  - Austin Arunika
+  - Venia Andira Ramadheena
+  publisher: AIP Conference Proceedings
+  date: '2024-01-01'
+  link: https://doi.org/hcx887
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1155/jotm/6631193
+  title: "Molecular Docking and Molecular Dynamics Study of Propolis Compounds of\
+    \ Sulabiroin\u2010A, Sulabiroin\u2010B, and Broussoflavonol F Toward Tuberculosis\
+    \ 3PTY Target Protein"
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Agrin Febrian Pradana
+  - Anggit Driasaditya
+  - Aditya Asprilla Sinaga
+  - Muhamad Sahlan
+  - Siti Norasmah Surip
+  publisher: Journal of Tropical Medicine
+  date: '2025-01-01'
+  link: https://doi.org/hcx889
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ISITIA59021.2023.10221000
+  title: The Design of Pressure Vessel Failure Risk Estimation Program Due to Uniform
+    Corrosion Based on Machine Learning with Artificial Neural Networks
+  authors:
+  - Helya Chafshoh Nafisah
+  - Fernanda Hartoyo
+  - Jaka Fajar Fatriansyah
+  - Donanta Dhaneswara
+  - Harry Joni Varia
+  publisher: 2023 International Seminar on Intelligent Technology and Its Applications
+    (ISITIA)
+  date: '2023-07-26'
+  link: https://doi.org/hcx89b
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.chphi.2025.100897
+  title: TiO2-functionalized mesoporous silica thin films synthesized by spin-coating
+    to enhance methylene blue and methyl orange removal efficiency
+  authors:
+  - Andreas Federico
+  - Donanta Dhaneswara
+  - Toto Sudiro
+  - Agrin Febrian Pradana
+  - Iping Suhariadi
+  - Siti Norasmah Surip
+  - Jaka Fajar Fatriansyah
+  publisher: Chemical Physics Impact
+  date: '2025-12-01'
+  link: https://doi.org/hcx89c
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.rineng.2026.111649
+  title: Ensemble machine learning for metals recovery prediction of lithium battery
+    bioleaching process
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhammad Rakha Alfarabi
+  - Andiko Putra Pratama Krisdiawan
+  - Agrin Febrian Pradana
+  - Reza Miftahul Ulum
+  - Siti Norasmah Surip
+  - Ali H. Jawad
+  publisher: Results in Engineering
+  date: '2026-09-01'
+  link: https://doi.org/hcx89d
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5109/6792822
+  title: Molecular Docking and Molecular Dynamics of Herbal Plants Phylantus Niruri
+    Linn (Green Meniran) towards of SARS-CoV-2 Main Protease
+  authors:
+  - ' Jaka Fajar Fatriansyah'
+  - ' Syarafina Ramadhanisa Kurnianto'
+  - ' Siti Norasmah Surip'
+  - ' Agrin Febrian Pradana'
+  - ' Ara Gamaliel Boanerges'
+  publisher: Evergreen
+  date: '2023-06-01'
+  link: https://doi.org/hcx89f
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ISRITI60336.2023.10467760
+  title: 'The Effect of Zn Doping to TiO<sub>2</sub> Thin Film Band Gap and Photocatalytic
+    Performance: Experiment and Density Functional Theory Simulation'
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Rudi Syah Putra
+  - Ahmad Nabil Shahab
+  - Ahmad Ramadhani
+  - Agrin Febrian Pradana
+  - Andreas Federico
+  - Helya Chafshoh Nafisah
+  - Iping Suhariadi
+  - Fairuz Septiningrum
+  - Donanta Dhaneswara
+  publisher: 2023 6th International Seminar on Research of Information Technology
+    and Intelligent Systems (ISRITI)
+  date: '2023-12-11'
+  link: https://doi.org/hcx89g
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0178584
+  title: Deep learning for life cycle assessment (LCA) score prediction on plastic
+    bottle packaging products
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Aurelia Divanti Thaqia
+  - Muhammad Syaikh Rohman
+  - Fernanda Hartoyo
+  - Donanta Dhaneswara
+  publisher: AIP Conference Proceedings
+  date: '2023-01-01'
+  link: https://doi.org/hcx89h
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.14716/ijtech.v15i2.6721
+  title: Synthesis of Mesoporous Silica from Sugarcane Bagasse as Adsorbent for Colorants
+    Using Cationic and Non-Ionic Surfactants
+  authors:
+  - Donanta Dhaneswara
+  - Audrey Tsania
+  - Jaka Fajar Fatriansyah
+  - Andreas Federico
+  - Ratu Ulfiati
+  - Rifai Muslih
+  - Mohd Sufri Mastuli
+  publisher: International Journal of Technology
+  date: '2024-02-05'
+  link: https://doi.org/hcx89j
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/BIOXPLORE68070.2026.11710142
+  title: Prediction Flavonoid Binding Affinity to Falcipain-2 Using Machine Learning
+  authors:
+  - Kensha Lutfi Miranda
+  - Zidni Ilman
+  - Rofif Diyar Saputra
+  - Achmad Nabawi Dewa Wardana
+  - Agrin Febrian Pradana
+  - Jaka Fajar Fatriansyah
+  publisher: 2026 Conference on Bioinformatics, Biomedical Engineering, and Biotechnology
+    Exploring New Frontiers in Healthcare (BIOXPLORE)
+  date: '2026-08-01'
+  link: https://doi.org/hcx89k
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/iSemantic63362.2024.10762597
+  title: Predicting The Melting Temperature Of Polymers Using Machine Learning
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Hanif Lanang Mahardi
+  - M. Ali Yafi Rizky
+  - Robertus Darwin Surya
+  - Andreas Federico
+  - Siti Norasmah Surip
+  publisher: 2024 International Seminar on Application for Technology of Information
+    and Communication (iSemantic)
+  date: '2024-09-21'
+  link: https://doi.org/hcx89m
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/12.0016652
+  title: 'Preface: 17th QiR International Conference'
+  authors: []
+  publisher: AIP Conference Proceedings
+  date: '2024-01-01'
+  link: https://doi.org/hcx89n
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.comptc.2026.116166
+  title: "An integrated white-box machine learning, techno-economic, and DFT framework\
+    \ for high-throughput discovery of hydrogen storage metal\u2013organic frameworks"
+  authors:
+  - Naufal Fawwaz Dienulloh
+  - Mohammad Farid Muktafa
+  - Mar'atul Fauziyah
+  - Muhammad Aziz
+  - Jaka Fajar Fatriansyah
+  - Aryo Pinandito
+  - Rama Oktavian
+  publisher: Computational and Theoretical Chemistry
+  date: '2027-02-01'
+  link: https://doi.org/hcx89p
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1039/d3se01573d
+  title: Synthesis and optimization of Ni/Mo-impregnated kaolin-based ZSM-5 as a catalytic
+    hydrocracking catalyst for heavy petroleum distillates
+  authors:
+  - Donanta Dhaneswara
+  - Jaka Fajar Fatriansyah
+  - Toto Sudiro
+  - Sri Harjanto
+  - Mohd Sufri Mastuli
+  - Andreas Federico
+  - Ratu Ulfiati
+  publisher: Sustainable Energy &amp; Fuels
+  date: '2024-01-01'
+  link: https://doi.org/hcx89q
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1063/5.0243151
+  title: Study of alumina and talc addition as filler on zircon-based metal mold coating
+  authors:
+  - Andreas Federico
+  - Agy Randhiko
+  - Jaka Fajar Fatriansyah
+  - Nofrijon Sofyan
+  - Donanta Dhaneswara
+  publisher: AIP Conference Proceedings
+  date: '2025-01-01'
+  link: https://doi.org/hcx89r
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ACCESS.2024.3450511
+  title: Machine Learning Assisted Tensile Strength Prediction and Optimization of
+    Ti Alloy
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhamad Rafi Aqila
+  - Iping Suhariadi
+  - Andreas Federico
+  - Dzaky Iman Ajiputro
+  - Agrin Febrian Pradana
+  - Yossi Andreano
+  - Muhammad Ali Yafi Rizky
+  - Donanta Dhaneswara
+  - Zainovia Lockman
+  - Su-Mi Hur
+  publisher: IEEE Access
+  date: '2024-01-01'
+  link: https://doi.org/hcx89s
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1109/ICITRI59340.2023.10249681
+  title: Development of Risk Estimation Program for Storage Tank Failure Due to Uniform
+    Corrosion Based on Deep Neural Network
+  authors:
+  - Andreas Federico
+  - Jaka Fajar Fatriansyah
+  - Gabriella Pasya Irianti
+  - Fernanda Hartoyo
+  - Muhammad Anis
+  publisher: 2023 International Conference on Information Technology Research and
+    Innovation (ICITRI)
+  date: '2023-08-16'
+  link: https://doi.org/hcx89t
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.32604/jrm.2025.02025-0182
+  title: Comparative Study of PLA/Kenaf Core and PLA/Kenaf Bast Flexural Properties
+  authors:
+  - Siti Norasmah Surip
+  - Wan Nor Raihan Wan Jaafar
+  - Jaka Fajar Fatriansyah
+  - Ing Kong
+  publisher: Journal of Renewable Materials
+  date: '2026-01-01'
+  link: https://doi.org/hcx89v
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.5109/6792887
+  title: Adsorption Capacity of Mesoporous SBA-15 Particles Synthesized from Corncobs
+    and Rice Husk at Different CTAB/P123 Ratios and Their Application for Dyes Adsorbent
+  authors:
+  - Donanta Dhaneswara
+  - Najla Zulfikar
+  - ' Jaka Fajar Fatriansyah'
+  - ' Mohd Sufri Mastuli'
+  - Iping Suhariadi
+  publisher: Evergreen
+  date: '2023-06-01'
+  link: https://doi.org/hcx89w
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.1016/j.rineng.2024.102717
+  title: Machine learning-based forward and inverse designs for prediction and optimization
+    of fracture toughness of aluminum alloy
+  authors:
+  - Jaka Fajar Fatriansyah
+  - Muhammad Riza Raihan Satrio
+  - Andreas Federico
+  - Iping Suhariadi
+  - Donanta Dhaneswara
+  - Nicolas Gascoin
+  publisher: Results in Engineering
+  date: '2024-09-01'
+  link: https://doi.org/gwm9g3
   plugin: sources.py
   file: sources.yaml

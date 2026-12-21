@@ -1,14 +1,12 @@
 ---
-name: Jane Smith
-image: images/photo.jpg
-role: principal-investigator
-affiliation: University of Colorado
-aliases:
-  - J. Smith
-  - J Smith
+name: Andiko Putra Pratama Krisdiawan
+image: images/team/ndiko.jpg
+role: master
+group: management
+affiliation: Universitas Indonesia
+
 links:
-  home-page: https://janesmith.com
-  orcid: 0000-0001-8713-9213
+  home-page: https://scholar.google.com/citations?user=Jnwr6-oAAAAJ&hl=en&oi=ao
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

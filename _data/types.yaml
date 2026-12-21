@@ -14,8 +14,12 @@ phd:
   icon: fa-solid fa-graduation-cap
   description: PhD Student
 
+master: 
+  icon: fa-solid fa-user-graduate 
+  description: Master Student 
+  
 undergrad:
-  icon: fa-solid fa-user-graduate
+  icon: fa-solid fa-school
   description: Undergraduate Student
 
 programmer:

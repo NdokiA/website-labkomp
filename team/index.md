@@ -7,29 +7,32 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Proudly introducing the people behind our research: the current members and alumni of the Computational Materials Laboratory, past and present, who have shaped the lab into what it is today.
+{: .intro}
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="role == 'pi'" %}
-{% include list.html data="members" component="portrait" filter="role != 'pi'" %}
+Management
+{: .intro}
 
-{% include section.html background="images/background.jpg" dark=true %}
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+{% include list.html data="members" component="portrait" filter="group == 'principal'" %}
+{% include list.html data="members" component="portrait" filter="group == 'management'" %}
 
 {% include section.html %}
 
-{% capture content %}
+Active Members
+{: .intro}
 
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
 
-{% endcapture %}
+{% include list.html data="members" component="portrait" filter="group == 'active'" %}
 
-{% include grid.html style="square" content=content %}
+{% include section.html %}
+
+Alumni
+{: .intro}
+
+
+{% include list.html data="members" component="portrait" filter="group == 'alumni'" %}
+
+{% include section.html %}
+

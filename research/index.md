@@ -7,16 +7,18 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Discover our latest research! Browse our publications in peer-reviewed international journals and conference proceedings here. We benefit from a dedicated computational resources and well-equipped laboratory facilities. None of this would be possible without the support of our funders and collaborators who work alongside us. 
+{: .intro}
 
 {% include section.html %}
 
+{% comment %}
 ## Highlighted
 
 {% include citation.html lookup="Open collaborative writing with Manubot" style="rich" %}
 
 {% include section.html %}
+{% endcomment %}
 
 ## All
 

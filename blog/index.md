@@ -7,8 +7,8 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %}Blog
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+Stay up to date with the latest news and stories about our latest publications, conference trips, international researches, and life behind the screens of Computational Materials Laboratory.
+Looking to join us? Open positions, including Research Assistant openings, are announced here first.
 
 {% include section.html %}
 
