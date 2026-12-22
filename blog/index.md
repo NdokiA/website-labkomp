@@ -9,12 +9,11 @@ nav:
 
 Stay up to date with the latest news and stories about our latest publications, conference trips, international researches, and life behind the screens of Computational Materials Laboratory.
 Looking to join us? Open positions, including Research Assistant openings, are announced here first.
+{: .intro}
 
 {% include section.html %}
 
 {% include search-box.html %}
-
-{% include tags.html tags=site.tags %}
 
 {% include search-info.html %}
 

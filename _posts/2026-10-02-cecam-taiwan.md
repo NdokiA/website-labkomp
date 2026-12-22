@@ -8,24 +8,29 @@ tags:
   - mlip
 ---
 
-Machine learning interatomic potentials (MLIPs) are changing how we simulate materials. First-principles methods such as density functional theory (DFT) are accurate, but they can only handle a few hundred atoms over very short timescales. Classical force fields reach much larger systems, but they often break down in complex chemical environments. MLIPs bridge the two: they learn the energy landscape of atoms from DFT data, then run simulations at near-quantum accuracy for a fraction of the cost.
+The process of developing new advanced materials have achieved a new height with the coming of Machine Learning Interatomic Potentials (MLIPs). First-principles calculations such as Density Functional Theory (DFT) are very accurate , but limited to only a few hundred atoms under a very short timescale. On the other hand, classical force fields sove this problem by reaching a much larger systems, but they break down in complex chemical environments. With MLIPs, this new method learns the energy landscape of atoms from DFT data and use it to run simulations at near-quantum accuracy with fraction of the cost.
 
-As MLIPs move from method development into real applications, the people who build these models and the people who use them need a place to meet. That was the goal of *Machine Learning Interatomic Potentials: Bridging Model Development and Interdisciplinary Applications*, a CECAM flagship workshop organized by CECAM-TW in Taiwan. With machine learning reshaping how materials are explored and optimized, the Computational Materials Laboratory sent a delegation to deepen our understanding of the field and bring this knowledge home to Universitas Indonesia, to help advance in-silico materials research in Indonesia.
+Countless research has shown MLIPs potential from method development into an actual real world applications. In order to bridge the people who build these models and people who use them, CECAM-TW organized a flagship workshop titled *Machine Learning Interatomic Potentials: Bridging Model Development and Interdisciplinary Applications* located in Academia Sinica, Taipei, Taiwan. With how rapidly machine learning revolutionalize how materials are explored, Lab. Komputasi Material sent their delegations to deepen our understanding of the field, bringing home the knowledge and advancing in-silico materials research in Indonesia.
 
 {% include figure.html image="images/blog/mlip-taiwan.jpeg" caption="Participants at CECAM-TW, Academia Sinica, Taipei." width="60%" %}
 
 ## Four Days at Academia Sinica
 
-The workshop ran for four days at Academia Sinica, from 30 September to 3 October 2026. Researchers from around the world presented both how they train and develop MLIPs and how they apply them to specific problems. Many of the speakers have built tools we use in our own work: Olexandr Isayev presented AIMNet2 for general-purpose molecular modeling, Seungwu Han spoke on universal MLIPs and agentic programs, and Gábor Csányi, one of the minds behind MACE, presented his work on first-principles force fields. Talks by Pavlo O. Dral, Michele Ceriotti, Nong Artrith and many others showed where the field is heading, from pushing the limits of unconstrained models to using machine learning to speed up materials discovery.
+The workshop ran for four days at Academia Sinica, from 30 September to 3 October 2026. Researchers from around the world presented both how they train and develop MLIPs and how they apply them to specific problems. Many of the speakers were renowned academist in their respective fields. [Olexandr Isayev]{https://scholar.google.com/citations?user=7ICaR4EAAAAJ} presented AIMNet2 for general-purpose molecular modelling. [Seungwu Han]{https://scholar.google.com/citations?user=DYhDLrAAAAAJ&hl=ko} spoke on his experiences with universal MLIPs and agentic programs. We were also fortunate enough to listen to the [Gábor Csányi]{https://scholar.google.com/citations?user=q39javYAAAAJ&hl=en}'s talks as one of the minds behind MACE. Talks by Pavlo O. Dral, Mihele Ceriotti, Nong Artrith, and many others gave us insight about where the opportunity is heading. To push the boundaries of machine learning no longer as an idealized potential in material science into an actual groundbreaking tool that restructure how computational materials should work. 
 
 ## Presenting Our Work
 
-We also presented two posters on our ongoing research, which combines generative AI, predictive models, MLIPs and first-principles calculations:
+In this occasion we also delivered two posters on our ongoing research, which combines generative AI, predictive models, MLIPs, and first-principles calculations into a single ML-guided material discovery workflow.
 
 - **ML-Guided Multi-Scale Screening of Ion-Doped Hydroxyapatite for Titanium Implant Coatings: From Classical Regression to DFT-Based Candidate Prioritization toward Machine-Learning Interatomic Potentials**
   Agrin Febrian Pradana, Jaka Fajar Fatriansyah, Donanta Dhaneswara
 - **Evaluating Generative AI for Efficient Perovskite Discovery through Chemical Diversity and Structural Validity**
   Andiko Putra Pratama Krisdiawan, Jaka Fajar Fatriansyah
+
+
+{% include figure.html image="images/blog/mlip-taiwan2.jpeg" caption="Presenting Our Ongoing Research at CECAM-TW" width="60%" %}
+
+Thankfully our posters are well received. We receive so many constructive feedbacks which we brought back home to help steer our research in a better direction. 
 
 ## What We Brought Home
 
