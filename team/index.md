@@ -24,7 +24,9 @@ Active Members
 {: .intro}
 
 
-{% include list.html data="members" component="portrait" filter="group == 'active'" %}
+{% include list.html data="members" component="portrait" filter="group == 'active' and role == 'master'" %}
+{% include list.html data="members" component="portrait" filter="group == 'active' and role == 'undergrad'" %}
+{% include list.html data="members" component="portrait" filter="group == 'active' and role == 'intern'" %}
 
 {% include section.html %}
 
@@ -33,12 +35,15 @@ Alumni
 
 {% assign alumni = site.members | where: "group", "alumni" %}
 {% assign years = alumni | map: "year" | uniq | sort | reverse %}
+{% assign roles = "postdoc,phd,master,undergrad,intern" | split: "," %}
 
 {% for year in years %}
 ### Class of {{year}}
 
-{% capture yearfilter %}group == 'alumni' and year == {{year}}{% endcapture %}
-{% include list.html data="members" component="portrait" filter=yearfilter %}
+{% for role in roles %}
+{% capture rolefilter %}group == 'alumni' and year == {{year}} and role == '{{role}}'{% endcapture %}
+{% include list.html data="members" component="portrait" filter=rolefilter rows="1" %}
+{% endfor %}
 {% endfor %}
 
 {% include section.html %}

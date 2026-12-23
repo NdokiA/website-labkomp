@@ -11,8 +11,6 @@ Lab. Komputasi Material advances materials development by bringing cutting-edge 
 
 {% capture text %}
 
-REMIND ME TO CHANGE THE IMAGE LATER!
-
 We utilize machine learning and in silico calculations to design and optimize materials, predicting their properties and screening available candidates ranging from metal alloys, photocatalyst materials, and bioactive compounds. These models are later paired with first-principles calculations, molecular dynamics, or even experiments to turn these conceptual results into actual, impactful materials.
 
 {%
@@ -28,7 +26,7 @@ We utilize machine learning and in silico calculations to design and optimize ma
 
 {%
   include feature.html
-  image="images/main/research.jpg"
+  image="images/main/research.png"
   link="research"
   title="Our Research"
   text=text
@@ -63,8 +61,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 {% endcomment %}
 {% capture text %}
 
-REMIND ME TO CHANGE THE IMAGE LATER! 
-
 A group of doctoral, master's, and undergraduate researchers from various fields that love to discover how materials behave using code, data, and even more data. We operate in a fun and collaborative environments with partners in Indonesia and around the world to give young scientists room to explore and lead.
 
 {%
@@ -80,7 +76,7 @@ A group of doctoral, master's, and undergraduate researchers from various fields
 
 {%
   include feature.html
-  image="images/main/team.jpg"
+  image="images/main/team.png"
   link="team"
   title="Our Team"
   text=text

@@ -11,10 +11,10 @@ nav:
 
 ## Featured
 
-{% include list.html component="project" data="projects" filter="group == 'featured'" style = "rich" %}
+{% include list.html component="project" data="projects" filter="group == 'featured'" style="rich" rows="4" %}
 
 {% include section.html %}
 
 ## More
 
-{% include list.html component="project" data="projects" filter="!group" style="rich" %}
+{% include list.html component="project" data="projects" filter="!group" style="rich" rows="4" %}

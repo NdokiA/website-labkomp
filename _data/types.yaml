@@ -22,6 +22,10 @@ undergrad:
   icon: fa-solid fa-school
   description: Undergraduate Student
 
+intern:
+  icon: fa-solid fa-id-badge
+  description: Intern
+
 programmer:
   icon: fa-solid fa-code
   description: Programmer

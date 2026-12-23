@@ -9,10 +9,4 @@ links:
   home-page: https://scholar.google.com/citations?user=Jnwr6-oAAAAJ&hl=en&oi=ao
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-Faucibus purus in massa tempor nec feugiat nisl pretium fusce.
-Elit at imperdiet dui accumsan.
-Duis tristique sollicitudin nibh sit amet commodo nulla facilisi.
-Vitae elementum curabitur vitae nunc sed velit dignissim sodales.
-Lacinia at quis risus sed vulputate odio ut.
-Magna eget est lorem ipsum.
+Lead Programmer at Lab. Komputasi Material, responsible for procuring and maintaining the lab's software, HPC systems, and computing resources. For any inquiries, please contact [andiko.putra@ui.ac.id](mailto:andiko.putra@ui.ac.id). Graduated in Physics from Universitas Brawijaya in 2025. Interested in machine learning modeling and first-principles calculations of the structural stability and electronic structure of inorganic materials.

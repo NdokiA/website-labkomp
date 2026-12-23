@@ -11,6 +11,10 @@
   | reverse
 %}
 
+{% if include.rows %}
+<div class="paginate" data-rows="{{ include.rows }}">
+{% endif %}
+
 {% for year in years %}
   {% assign data = year.items %}
 
@@ -33,6 +37,7 @@
       date=d.date
       description=d.description
       excerpt=d.excerpt
+      group=d.group
       height=d.height
       icon=d.icon
       id=d.id
@@ -57,3 +62,7 @@
     %}
   {% endfor %}
 {% endfor %}
+
+{% if include.rows %}
+</div>
+{% endif %}

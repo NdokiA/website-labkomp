@@ -9,9 +9,15 @@
 
 {% assign type = site.data.types[member.role] %}
 
+{% comment %} only these groups link to their member page {% endcomment %}
+{% assign clickable = false %}
+{% if member.group == "principal" or member.group == "management" %}
+  {% assign clickable = true %}
+{% endif %}
+
 <div class="portrait-wrapper">
   <a
-    {% if page.slug != member.slug %}
+    {% if clickable and page.slug != member.slug %}
       href="{{ member.url | relative_url | uri_escape }}"
     {% endif %}
     class="portrait"
