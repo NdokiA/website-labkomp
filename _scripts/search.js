@@ -168,6 +168,7 @@
     updateInfoBox(query, x, n);
     updateTags(query);
     highlightMatches(parts);
+    window.dispatchEvent(new CustomEvent("searchdone", { detail: query }));
   };
 
   // update url based on query
